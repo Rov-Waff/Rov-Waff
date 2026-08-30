@@ -56,4 +56,3 @@
 </p>
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Rov-Waff&layout=compact&langs_count=888)](https://github-stats-extended.vercel.app/api/top-langs?username=Rov-Waff&layout=compact&langs_count=888)
-<iframe id="15621726" allowtransparency="true" frameborder="0" style="border:none;" src="https://www.chess.com/emboard?id=15621726"></iframe><script nonce="chesscom-diagram">window.addEventListener("message",e=>{e['data']&&"15621726"===e['data']['id']&&document.getElementById(`${e['data']['id']}`)&&(document.getElementById(`${e['data']['id']}`).style.height=`${e['data']['frameHeight']+37}px`)});</script>
